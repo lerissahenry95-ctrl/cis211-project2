@@ -25,3 +25,22 @@ if (productFilter && filterResult) {
       "Showing " + visibleCount + " product(s).";
   });
 }
+const orderProduct = document.getElementById("order-product");
+const orderQuantity = document.getElementById("order-quantity");
+const calculateOrder = document.getElementById("calculate-order");
+const orderResult = document.getElementById("order-result");
+
+if (orderProduct && orderQuantity && calculateOrder && orderResult) {
+  calculateOrder.addEventListener("click", function () {
+    const price = Number(orderProduct.value);
+    const quantity = Number(orderQuantity.value);
+
+    if (!Number.isInteger(quantity) || quantity < 1 || quantity > 100) {
+      orderResult.textContent = "Please enter a quantity between 1 and 100.";
+      return;
+    }
+
+    const total = price * quantity;
+    orderResult.textContent = "Estimated total: $" + total.toFixed(2);
+  });
+}
