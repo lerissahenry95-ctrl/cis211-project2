@@ -44,3 +44,50 @@ if (orderProduct && orderQuantity && calculateOrder && orderResult) {
     orderResult.textContent = "Estimated total: $" + total.toFixed(2);
   });
 }
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  padding: 8px;
+  margin: 5px 0 12px;
+  max-width: 100%;
+}
+
+button {
+  background-color: #7b3f32;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #d17b45;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  header {
+    padding: 20px 10px;
+  }
+}
