@@ -12,7 +12,6 @@
     <p>Sweet Haven Bakery</p>
     <h1>Our Freshly Baked Treats</h1>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
   <nav aria-label="Main navigation">
     <ul>
       <li><a href="index.html">Home</a></li>
@@ -26,14 +25,18 @@
          details. Label sample prices as fictional. Use clear headings and
          lists or other suitable semantic HTML. Do not build a real checkout. -->
     <section>
-      <h2>Our products </h2>
-      <p> At Sweet Haven Bakery, we offer freshly baked treats for everyday enjoyment and special occasions. Customers can choose from cupcakes, muffins, cookies, and custom cakes.</p>
-      1. Cupcakes – $3.00 each: Soft cupcakes with sweet frosting, available in different flavors.
-      2. Muffins – $2.75 each: Freshly baked muffins, perfect for breakfast or a snack.
-      3. Cookies – $2.00 each: Delicious cookies with a soft center and golden edges.
-      4. Custom Cakes – Starting at $25.00: Cakes made for birthdays and special celebrations.
-      
-    <!-- Later: add space for two useful student-written JavaScript features
+  <h2>Find a Treat</h2>
+  <label for="product-filter">Choose a product:</label>
+  <select id="product-filter">
+    <option value="all">All products</option>
+    <option value="cupcakes">Cupcakes</option>
+    <option value="muffins">Muffins</option>
+    <option value="cookies">Cookies</option>
+    <option value="cakes">Custom Cakes</option>
+  </select>
+  <p id="filter-result">Showing all products.</p>
+</section> 
+   <!-- Later: add space for two useful student-written JavaScript features
          after the JavaScript lessons. Do not count the supplied form helper. -->
   </main>
   <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
