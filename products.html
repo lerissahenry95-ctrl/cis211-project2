@@ -21,47 +21,81 @@
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
+ 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <title>Products | Sweet Haven Bakery</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <p>Sweet Haven Bakery</p>
+    <h1>Our Freshly Baked Treats</h1>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
   <main id="main-content">
-    <!-- TODO: Add at least four named products or services with meaningful
-         details. Label sample prices as fictional. Use clear headings and
-         lists or other suitable semantic HTML. Do not build a real checkout. -->
     <section>
-  <h2>Find a Treat</h2>
-  <label for="product-filter">Choose a product:</label>
-  <select id="product-filter">
-    <option value="all">All products</option>
-    <option value="cupcakes">Cupcakes</option>
-    <option value="muffins">Muffins</option>
-    <option value="cookies">Cookies</option>
-    <option value="cakes">Custom Cakes</option>
-  </select>
-  <p id="filter-result">Showing all products.</p>
+      <h2>Our Products</h2>
+      <p>At Sweet Haven Bakery, we offer freshly baked treats for everyday enjoyment and special occasions. Customers can choose from cupcakes, muffins, cookies, and custom cakes.</p>
+
+      <p>All prices below are fictional sample prices for this student demonstration.</p>
+
+      <h2>Find a Treat</h2>
+      <label for="product-filter">Choose a product:</label>
+      <select id="product-filter">
+        <option value="all">All products</option>
+        <option value="cupcakes">Cupcakes</option>
+        <option value="muffins">Muffins</option>
+        <option value="cookies">Cookies</option>
+        <option value="cakes">Custom Cakes</option>
+      </select>
+
+      <p id="filter-result">Showing all products.</p>
+
       <ul id="product-list">
-  <li data-category="cupcakes">Cupcakes – $3.00 each: Soft cupcakes with sweet frosting, available in different flavors.</li>
-  <li data-category="muffins">Muffins – $2.75 each: Freshly baked muffins, perfect for breakfast or a snack.</li>
-  <li data-category="cookies">Cookies – $2.00 each: Delicious cookies with a soft center and golden edges.</li>
-  <li data-category="cakes">Custom Cakes – Starting at $25.00: Cakes made for birthdays and special celebrations.</li>
-</ul>
-<p>All prices are fictional sample prices for this student demonstration.</p>
+        <li data-category="cupcakes">Cupcakes – $3.00 each: Soft cupcakes with sweet frosting, available in different flavors.</li>
+        <li data-category="muffins">Muffins – $2.75 each: Freshly baked muffins, perfect for breakfast or a snack.</li>
+        <li data-category="cookies">Cookies – $2.00 each: Delicious cookies with a soft center and golden edges.</li>
+        <li data-category="cakes">Custom Cakes – Starting at $25.00: Cakes made for birthdays and special celebrations.</li>
+      </ul>
+    </section>
+
+    <section>
       <h2>Estimate Your Order</h2>
 
-<label for="order-product">Choose a treat:</label>
-<select id="order-product">
-  <option value="3">Cupcakes - $3.00 each</option>
-  <option value="2.75">Muffins - $2.75 each</option>
-  <option value="2">Cookies - $2.00 each</option>
-</select>
+      <label for="order-product">Choose a treat:</label>
+      <select id="order-product">
+        <option value="3">Cupcakes - $3.00 each</option>
+        <option value="2.75">Muffins - $2.75 each</option>
+        <option value="2">Cookies - $2.00 each</option>
+      </select>
 
-<label for="order-quantity">Quantity:</label>
-<input type="number" id="order-quantity" min="1" max="100" value="1">
+      <label for="order-quantity">Quantity:</label>
+      <input type="number" id="order-quantity" min="1" max="100" value="1">
 
-<button type="button" id="calculate-order">Calculate Total</button>
+      <button type="button" id="calculate-order">Calculate Total</button>
 
-<p id="order-result">Your estimated total will appear here.</p>
-</section> 
-   <!-- Later: add space for two useful student-written JavaScript features
-         after the JavaScript lessons. Do not count the supplied form helper. -->
+      <p id="order-result">Your estimated total will appear here.</p>
+      <p>This is only a price estimate. No orders are placed.</p>
+    </section>
   </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+
+  <footer>
+    <p>Fictional student demonstration. No orders or messages are processed.</p>
+  </footer>
 </body>
 </html>
