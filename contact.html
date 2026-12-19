@@ -3,27 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: Contact | Your business</title>
+  <title>Contact | Sweet Haven Bakery</title>
   <script src="assets/form-demo.js" defer></script>
 </head>
 <body>
   <a href="#main-content">Skip to main content</a>
   <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful contact page heading</h1>
+    <p> Sweet Haven Bakery </p>
+    <h1>Contact Us at 1800 123-4567</h1>
   </header>
   <!-- TODO: Replace each # below with the correct relative HTML filename. -->
   <nav aria-label="Main navigation">
     <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
   <main id="main-content">
     <section>
-      <h2>TODO: Fictional opening hours</h2>
+      <h2>- Monday–Friday: 8 AM–6 PM
+          - Saturday: 9 AM–5 PM
+          - Sunday: 10 AM–3 PM</h2>
       <!-- TODO: Add a table with a caption, appropriate th headings,
            and at least 3 body rows. -->
     </section>
@@ -34,11 +36,24 @@
       <form id="contact-demo" aria-describedby="demo-note">
         <fieldset id="demo-fields" disabled>
           <legend>Your sample inquiry</legend>
-          <!-- TODO: Inside this fieldset add four required, labeled controls:
-               name (text), email (email), topic (select with blank first option
-               and at least 3 real choices), and message (textarea, minlength 10).
-               Each control needs a unique id and a name attribute.
-               Add a button with type="submit" and the text "Check demo form". -->
+          <!--  <label for="customer-name">Name:</label>
+<input type="text" id="customer-name" name="name" required>
+
+<label for="customer-email">Email:</label>
+<input type="email" id="customer-email" name="email" required>
+
+<label for="inquiry-topic">What are you contacting us about?</label>
+<select id="inquiry-topic" name="topic" required>
+  <option value="">Choose a topic</option>
+  <option value="products">Product questions</option>
+  <option value="custom-cakes">Custom cake inquiries</option>
+  <option value="general">General questions</option>
+</select>
+
+<label for="customer-message">Message:</label>
+<textarea id="customer-message" name="message" minlength="10" required></textarea>
+
+<button type="submit">Check demo form</button> -->
         </fieldset>
       </form>
       <p id="demo-status" role="status">Demo only. Use fictional information.</p>
