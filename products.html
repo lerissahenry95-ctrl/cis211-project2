@@ -36,6 +36,21 @@
     <option value="cakes">Custom Cakes</option>
   </select>
   <p id="filter-result">Showing all products.</p>
+      <h2>Estimate Your Order</h2>
+
+<label for="order-product">Choose a treat:</label>
+<select id="order-product">
+  <option value="3">Cupcakes - $3.00 each</option>
+  <option value="2.75">Muffins - $2.75 each</option>
+  <option value="2">Cookies - $2.00 each</option>
+</select>
+
+<label for="order-quantity">Quantity:</label>
+<input type="number" id="order-quantity" min="1" max="100" value="1">
+
+<button type="button" id="calculate-order">Calculate Total</button>
+
+<p id="order-result">Your estimated total will appear here.</p>
 </section> 
    <!-- Later: add space for two useful student-written JavaScript features
          after the JavaScript lessons. Do not count the supplied form helper. -->
